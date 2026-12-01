@@ -89,7 +89,7 @@ Calculates total disk head movement for each algorithm.
 ```text
 OS-Resource-Management-Simulator/
 │
-├── Rahul_os_capstone_.ipynb
+├── hemant_os_capstone_.ipynb
 │
 └── README.md
 ```
@@ -191,7 +191,7 @@ After completing this project, I learned:
 
 ## 👨‍💻 Author
 
-**Rahul**
+**hemant**
 
 B.Tech CSE Core  
 Roll Number: 2401010262
